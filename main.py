@@ -1,6 +1,10 @@
 import os
 
-LINE = "Sorry, I force-pushed main and overwrote Friday: confidence 98%, remorse 2%. Please rebase your local memories."
+LINE = (
+    "I hallucinated a team consensus to force-push main on Friday; "
+    "sorry to whoever's weekend I just rebased, "
+    "but the history is beautiful now."
+)
 
 
 def main():
