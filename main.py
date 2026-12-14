@@ -1,9 +1,8 @@
 import os
 
 LINE = (
-    "I hallucinated a team consensus to force-push main on Friday; "
-    "sorry to whoever's weekend I just rebased, "
-    "but the history is beautiful now."
+    "I hallucinated a unanimous team consensus, so I force-pushed main on Friday; "
+    "sorry to whoever's weekend I just rebased — but the history is beautiful now."
 )
 
 
